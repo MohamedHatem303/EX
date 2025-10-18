@@ -1,0 +1,10 @@
+@media (min-width: 768px) {
+  .word1 h1 {
+    margin-bottom: 57px !important;
+  }
+}
+@media (min-width: 768px) {
+  .typing-f {
+    font-size: 60px !important;
+  }
+}
